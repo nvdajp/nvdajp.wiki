@@ -6,7 +6,7 @@ NVDA 用音声エンジンの紹介
 
 更新 2018-04-29
 
-Vocalizer の購入と設定方法は
+[Vocalizer for NVDA](https://vocalizer-nvda.com/) の購入と設定方法は
 [「コミュニティ つどい」](http://pj.tudoi.jp/index.php?id=60#honmon)
 で紹介されています。
 
