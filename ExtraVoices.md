@@ -215,3 +215,11 @@ NVDAメニュー・設定・音声エンジンから
 音声エンジン(S) Nuance Vocalizer
 
 を選択します
+
+## KCトーカー
+
+[KCトーカー販売ページ](http://www.knowlec.com/?page_id=2700)
+
+## NVDAヘルプデスク版
+
+[NVDAヘルプデスク版](https://nvda.help/nvdahdinformation)
