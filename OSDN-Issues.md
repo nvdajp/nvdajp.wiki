@@ -292,8 +292,6 @@ MFC RichEditViewの読み上げ
 - [x] 状況: Skype のバージョンアップにより解決
 
 
-```
-
 ## [36625 : wxPythonのwx.html2モジュール追加](https://osdn.net/projects/nvdajp/ticket/36625)
 - [ ] 状況: オープン
 * 登録日時: 2016-09-06 07:12
