@@ -289,22 +289,8 @@ MFC RichEditViewの読み上げ
 ```
 
 ## [36764 : Skypeの日本語入力の読み上げの不具合](https://osdn.net/projects/nvdajp/ticket/36764)
-- [x] 状況: オープン
-* 登録日時: 2016-11-01 13:45
-* 最終更新: 2017-09-02 19:05
-* 報告者: nishimoto
-* チケットの種類: バグ
-* コンポーネント: 本家
-* 優先度: 5 - 中
-* 重要度: 5 - 中
-* 解決法: なし
-* [OSDN チケット 36764 へのリンク](https://osdn.net/projects/nvdajp/ticket/36764)
+- [x] 状況: Skype のバージョンアップにより解決
 
-```
-環境
-  * Windows 10 (1607) x64
-  * NVDA 2016.4jp-beta-161031
-...
 
 ```
 
