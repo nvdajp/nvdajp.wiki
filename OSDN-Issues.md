@@ -368,24 +368,8 @@ Microsoft IME 候補確定直後のスペースや改行の入力で点字カー
 ```
 
 ## [35953 : Excel で F4 キー（直前の操作のリピート）がきかなくなる](https://osdn.net/projects/nvdajp/ticket/35953)
-- [ ] 状況: オープン
-* 登録日時: 2016-01-21 21:47
-* 最終更新: 2016-05-12 21:56
-* 報告者: nishimoto
-* チケットの種類: バグ
-* コンポーネント: 本家
-* 優先度: 5 - 中
-* 重要度: 5 - 中
-* 解決法: 受領
-* [OSDN チケット 35953 へのリンク](https://osdn.net/projects/nvdajp/ticket/35953)
+- [*] 状況: 本家 2019.1 で対応 https://github.com/nvaccess/nvda/issues/5695
 
-```
-本家にチケットを書きました：
-https://github.com/nvaccess/nvda/issues/5695
-ちょっと再現手順が違いますが、日本語でMLに書いた説明は以下の内容です：
-...
-
-```
 
 ## [35902 : Windows Live Mail で文字確認時のエラー音](https://osdn.net/projects/nvdajp/ticket/35902)
 - [ ] 状況: オープン
