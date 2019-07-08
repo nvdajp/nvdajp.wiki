@@ -4,7 +4,7 @@ NVDA 用音声エンジンの紹介
 
 ## Vocalizer for NVDA
 
-更新 2018-04-29
+更新 2019-07-08
 
 [Vocalizer for NVDA](https://vocalizer-nvda.com/) の購入と設定方法は
 [「コミュニティ つどい」](http://pj.tudoi.jp/index.php?id=60#honmon)
@@ -20,6 +20,10 @@ https://www.paypal.com/jp/signup/account
 
 クレジットカード以外に、
 国際ブランドがついたデビットカード(Visaデビットなど）が使える。
+
+銀行口座は口座振替設定を行うと使用できる。
+（みずほ銀行、三井住友銀行、三菱UFJ銀行、ゆうちょ銀行、りそな銀行、埼玉りそな銀行）
+https://www.paypal.com/jp/webapps/mpp/personal/how-to-signup-personal
 
 PayPal の問い合わせ先（日本語）
 https://www.paypal.com/jp/webapps/mpp/corporate/contact
