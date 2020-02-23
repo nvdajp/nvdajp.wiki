@@ -5,7 +5,7 @@
 * 翻訳はNVDA日本語チームの @minakononogaki と @nishimotz が行っています。
 * NVDA 本家版のご利用を前提とした説明ですが、NVDA 日本語版については訳注で補足します。また「私たちは」を「NV Accessは」と言い換えている箇所があります。
 * NVDA日本語チームのサイトには[プライバシーポリシーのページ](https://team.nvda.jp/?page_id=361)があります。
-* [NVDA 相談会 in サイトワールド2019 開催報告](https://team.nvda.jp/?p=435)
+* [NVDA 相談会 in サイトワールド2019 開催報告](https://team.nvda.jp/?p=435) にてNVDAを業務で使っている事例などを紹介しています。
 
 ## 企業へのサポート
 あなたの組織が技術サポートを必要とする場合、また、社内ソフトウェアのアクセシビリティを上げるためのカスタマイズを必要とする場合、[NV Accessのコンサルティングのページ](https://www.nvaccess.org/services)をご覧いただくか、NV Accessにお問い合わせ下さい。
