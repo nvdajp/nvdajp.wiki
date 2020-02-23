@@ -105,7 +105,7 @@ NVDAには、プログラムをどのように動作させるかを変えるこ�
 * 訳注：[コマンドラインオプション（日本語版のユーザーガイド）](https://www.nvda.jp/nvda2019.3.1jp/ja/userGuide.html#CommandLineOptions)
 
 ## NVDAアドオン
-アドオンは、NVDAに追加の機能を付け加える方法です。アドオンは、カスタマイズされたデータベースや他のプログラムを含む、特定のプログラム内での機能を提供出来ます。アドオンは、boardを横切る追加機能も付け加えられます。公式のアドオンレポジトリがあります。もし、あなたの環境が、特注のアドオンによって利益を得られると感じる場合は、[NV Access の相談ページ](https://www.nvaccess.org/services)や [NV Access のお問い合わせフォーム](https://www.nvaccess.org/contact-us)をご利用ください。
+アドオンは、NVDAに追加の機能を付け加える方法です。アドオンは、カスタマイズされたデータベースや他のプログラムを含む、特定のプログラム内でのNVDAの機能を提供出来ます。またアドオンによってNVDAに全面的に機能を付け加えることもできます。[公式のアドオンレポジトリ](https://addons.nvda-project.org/index.en.html)があります。もし、あなたの環境で特注のアドオンを導入する価値がある場合は、[NV Access の相談ページ](https://www.nvaccess.org/services)や [NV Access のお問い合わせフォーム](https://www.nvaccess.org/contact-us)をご利用ください。
 
 アドオンを全く利用しない場合は、`-disable-addons` のコマンドラインオプションで、NVDAのアドオンが利用されないようになります。
 
