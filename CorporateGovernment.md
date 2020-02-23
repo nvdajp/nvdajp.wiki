@@ -119,7 +119,7 @@ NVDAがインターネットにアクセスするのを避け、ログを利用�
 
 ## NVDAのデプロイ
 
-NVDAは、NVDAのバッチでのデプロイを支援するための、たくさんの[コマンドラインオプション](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#CommandLineOptions)を持っています。これらは、以下を含みます。
+NVDAにはバッチ処理でのデプロイを支援するための、たくさんの[コマンドラインオプション](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#CommandLineOptions)を持っています。これらは、以下を含みます。
 
 * `-minimal` 音なし、インターフェースなし、起動メッセージなし、等
 * `-install` NVDAをインストールする（新しくインストールされたコピーを起動する）
