@@ -3,6 +3,7 @@
 * 制定：2012年7月9日
 * 改定：[2014年3月24日](https://osdn.net/projects/nvdajp/ticket/33387)
 * 改定：[2020年1月1日](https://github.com/nvdajp/nvdajp/issues/230)
+* [役員名簿](https://github.com/nvdajp/nvdajp/wiki/BoardMembers)
 
 ## 第１条（名称）
 本団体は、「NVDA日本語チーム」（英語表記 NVDA Japanese Team）と称する。
