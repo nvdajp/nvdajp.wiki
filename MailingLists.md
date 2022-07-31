@@ -12,16 +12,6 @@ Google アカウントがなくても nvda-japanese-users+subscribe@googlegroups
 
 現在は NVDA 日本語チームが管理しています。
 
-## 「らくらくNVDA」メーリングリスト
-
-神奈川県視覚障碍者情報・雇用・福祉ネットワーク（略称View-Net神奈川）が NVDA サポートメーリングリスト（略称らくらくNVDA）を開設しています。
-
-NVDA の普及と利用促進を目的としており、NVDAに興味がある方であればどなたでも入会いただけます。
-
- * [NVDAコーナー View-Net神奈川](http://view-net.org/nvda)
-
-管理者はNVDA日本語チームではありません。「らくらくNVDA」の利用規約をご確認の上、ご利用ください。
-
 ## nvdajp-team メーリングリスト
 
 nvdajp-team はNVDA日本語チーム参加者のメーリングリストです。
@@ -30,13 +20,7 @@ nvdajp-team はNVDA日本語チーム参加者のメーリングリストです�
 
 [nvdajp-team メーリングリストについて](https://team.nvda.jp/?p=653)
 
-## nvdajp-python メーリングリスト
-
-NVDA日本語チームが運用する Python プログラミングの情報交換リストです。
-
-https://nvdajp.groups.io/g/python
-
-## NVDA日本語チームの説明
+### NVDA日本語チームの説明
 
   * NVDA日本語チームの参加者：メーリングリスト nvdajp-team の参加者
   * 運営グループ：リリースやリポジトリなどの責任者
@@ -55,4 +39,20 @@ NVDA日本語チームによるものではなく、本家 NVDA プロジェク�
 
  * [NVDA Screen Reader Development](https://groups.io/g/nvda-devel)
  * [NVDA Add-ons Central](https://nvda-addons.groups.io/g/nvda-addons)
+
+## nvdajp-python メーリングリスト
+
+NVDA日本語チームが運用する Python プログラミングの情報交換リストです。
+
+https://nvdajp.groups.io/g/python
+
+## 「らくらくNVDA」メーリングリスト
+
+神奈川県視覚障碍者情報・雇用・福祉ネットワーク（略称View-Net神奈川）が NVDA サポートメーリングリスト（略称らくらくNVDA）を開設しています。
+
+NVDA の普及と利用促進を目的としており、NVDAに興味がある方であればどなたでも入会いただけます。
+
+ * [NVDAコーナー View-Net神奈川](http://view-net.org/nvda)
+
+管理者はNVDA日本語チームではありません。「らくらくNVDA」の利用規約をご確認の上、ご利用ください。
 
