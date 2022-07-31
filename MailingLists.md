@@ -2,15 +2,17 @@
 
 ## nvda-japanese-users メーリングリスト
 
-日本における NVDA ユーザーの情報交換のためのメーリングリストで、Google グループで運用されています。
+日本における NVDA ユーザーの情報交換のためのメーリングリストです。
+
+現在は NVDA 日本語チームが管理しています。
 
  * [nvda-japanese-users](https://groups.google.com/forum/#!forum/nvda-japanese-users)
+
+運用には Google グループを使用しています。
 
 Google アカウントがなくても nvda-japanese-users+subscribe@googlegroups.com へのメール送信で登録できます。
 
 過去ログは公開されます。
-
-現在は NVDA 日本語チームが管理しています。
 
 ## nvdajp-team メーリングリスト
 
