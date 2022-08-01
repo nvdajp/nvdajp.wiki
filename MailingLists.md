@@ -14,14 +14,6 @@ Google アカウントがなくても nvda-japanese-users+subscribe@googlegroups
 
 過去ログは公開されます。
 
-## GitHub ディスカッション
-
-メーリングリストではなく掲示板のような場所ですが、質問には GitHub ディスカッションもご利用いただけます。
-
- * https://github.com/nvdajp/nvdajp/discussions
-
-GitHub での活動にはアカウントが必要な場合があります。Personal アカウントの無料プランでご利用いただけます。
-
 ## nvdajp-team メーリングリスト
 
 nvdajp-team はNVDA日本語チーム参加者のメーリングリストです。
@@ -42,6 +34,14 @@ nvdajp-team はNVDA日本語チーム参加者のメーリングリストです�
   * 参加者の貢献を無断利用せず適切に扱う
 
 開発への貢献の記録は[貢献者](http://sourceforge.jp/projects/nvdajp/wiki/contributors_ja)の名義で行います。
+
+## GitHub ディスカッション
+
+GitHub ディスカッションはメーリングリストではありませんが掲示板のようなシステムです。質問をしていただくための Q&A というグループがあります。
+
+ * https://github.com/nvdajp/nvdajp/discussions
+
+GitHub での活動にはアカウントが必要な場合があります。Personal アカウントの無料プランでご利用いただけます。
 
 ## 本家のメーリングリスト
 
