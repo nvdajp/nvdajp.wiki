@@ -14,6 +14,10 @@ Google アカウントがなくても nvda-japanese-users+subscribe@googlegroups
 
 過去ログは公開されます。
 
+発言するには以下のメールアドレスにメール送信してください。
+
+ * `nvda-japanese-users@googlegroups.com`
+
 ## nvdajp-team メーリングリスト
 
 nvdajp-team はNVDA日本語チーム参加者のメーリングリストです。
