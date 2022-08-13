@@ -8,6 +8,7 @@
 * [NVDA 相談会 in サイトワールド2019 開催報告](https://team.nvda.jp/?p=435) にてNVDAを業務で使っている事例などを紹介しています。
 * [NVDA に対応したアプリ開発](https://www.nvda.jp/nvda2020.2jp/ja/readmejp.html#toc63)
 * [セキュリティ問題の報告](https://github.com/nvdajp/nvdajp/security/policy)
+* [Security Advisories (NV Access)](https://github.com/nvaccess/nvda/security/advisories)
 
 ## 企業へのサポート
 あなたの組織が技術サポートを必要とする場合、また、社内ソフトウェアのアクセシビリティを上げるためのカスタマイズを必要とする場合、[NV Accessのコンサルティングのページ](https://www.nvaccess.org/services)をご覧いただくか、NV Accessにお問い合わせ下さい。
