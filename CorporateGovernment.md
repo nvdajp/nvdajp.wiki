@@ -118,7 +118,7 @@ NVDAには、プログラムをどのように動作させるかを変えるこ�
 
 アドオンを全く利用しない場合は、`-disable-addons` のコマンドラインオプションで、NVDAのアドオンが利用されないようになります。
 
-* 訳注：NV Access のサービスは英語で提供されています。また NV Access のサービスは NVDA 本家版が対象です。日本語でのサービスやNVDA日本語版についてのご相談は [NVDA日本語版のサイト](https://www.nvda.jp/) やメールアドレス nvdajp@nvda.jp をご利用ください。
+* 訳注：NV Access のサービスは英語で提供されています。また NV Access のサービスは NVDA 本家版が対象です。日本語でのサービスやNVDA日本語版についてのご相談は [NVDA日本語版の情報交換](https://www.nvda.jp/#ml) やメールアドレス nvdajp@nvda.jp をご利用ください。
 * 訳注：NVDA本家版用に開発されたアドオンはNVDA日本語版でも利用できます。
 * 訳注：[NVDAコミュニティによるアドオン紹介サイト](https://addons.nvda-project.org/index.ja.html)
 
