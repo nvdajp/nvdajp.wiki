@@ -237,3 +237,7 @@ NVDAメニュー・設定・音声エンジンから
 更新 2021-03-08
 
 - NVDAヘルプデスク版アドオンは販売を終了したとのことです。サポートについては販売元にご確認ください。
+
+## HISS
+
+[High-speed Synthesizer For NVDA](https://actlab.org/software/HISS)
