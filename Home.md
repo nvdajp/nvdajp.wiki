@@ -4,7 +4,7 @@ NVDA日本語チーム (NVDA Japanese Team) は日本におけるNVDAの開発�
 
  * [行動規範](https://github.com/nvdajp/nvdajp/wiki/CODE_OF_CONDUCT)
  * [オンラインイベント](https://nvdajp.connpass.com/event/)
- * メールアドレス nvdajp@nvda.jp に私信でいただいたご意見は、個人を特定できないように修正して公開させていただくことがあります。
+ * 私信でいただいたご意見は、個人を特定できないように修正して公開させていただくことがあります。
  * Twitter [#nvdajp](http://twitter.com/#!/search?q=%23nvdajp) で情報交換が行われています。
  * [Skype交流会](https://osdn.net/projects/nvdajp/wiki/SkypeMeeting)
  * Twitter [@nvdajp](http://twitter.com/#!/nvdajp) で GitHub の活動をお知らせします。
