@@ -1,4 +1,4 @@
-# 開発者(アクセシビリティチェック)のためのNVDA
+# 開発者のためのNVDA教材リンク
 
 * [NVDAでアクセシビリティチェック【freeeアクセシビリティチーム】](https://www.youtube.com/playlist?list=PLmkNfH1cqh_H1HjnnDNmqSXmS7E_XttHg)
 * [「スクリーンリーダーは怖くない! NVDA & VoiceOver 10の基本テクニック」【GAAD Japan 2021】](https://www.youtube.com/watch?v=BlrqBNfnwwc)
