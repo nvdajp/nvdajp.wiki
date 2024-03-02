@@ -12,7 +12,7 @@ NVDA日本語チーム (NVDA Japanese Team) は日本におけるNVDAの開発�
  * [team.nvda.jp](https://team.nvda.jp) は活動報告ブログです。
  * [メーリングリスト](https://github.com/nvdajp/nvdajp/wiki/MailingLists)
  * [運営規約](https://github.com/nvdajp/nvdajp/wiki/JapaneseTeam)
- * [NVDA日本語版の貢献者](https://osdn.net/projects/nvdajp/wiki/contributors_ja)
+ * [NVDA日本語版の貢献者](https://github.com/nvdajp/nvdajp/wiki/contributors_ja)
  * [旧システム (OSDN) Wiki フロントページ](https://osdn.net/projects/nvdajp/wiki/FrontPage)
 
 ## NVDA について
