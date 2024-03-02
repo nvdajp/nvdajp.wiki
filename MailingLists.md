@@ -37,7 +37,7 @@ nvdajp-team はNVDA日本語チーム参加者のメーリングリストです�
   * 代表や運営グループの責任や義務をその他の参加者に転嫁しない
   * 参加者の貢献を無断利用せず適切に扱う
 
-開発への貢献の記録は[貢献者](http://sourceforge.jp/projects/nvdajp/wiki/contributors_ja)の名義で行います。
+開発への貢献の記録は[貢献者](https://github.com/nvdajp/nvdajp/wiki/contributors_ja)の名義で行います。
 
 ## GitHub ディスカッション
 
