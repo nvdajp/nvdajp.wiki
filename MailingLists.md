@@ -54,12 +54,6 @@ NVDA日本語チームによるものではなく、本家 NVDA プロジェク�
  * [NVDA Screen Reader Development](https://groups.io/g/nvda-devel)
  * [NVDA Add-ons Central](https://nvda-addons.groups.io/g/nvda-addons)
 
-## nvdajp-python メーリングリスト
-
-NVDA日本語チームが運用する Python プログラミングの情報交換リストです。
-
-https://nvdajp.groups.io/g/python
-
 ## 「らくらくNVDA」メーリングリスト
 
 神奈川県視覚障碍者情報・雇用・福祉ネットワーク（略称View-Net神奈川）が NVDA サポートメーリングリスト（略称らくらくNVDA）を開設しています。
