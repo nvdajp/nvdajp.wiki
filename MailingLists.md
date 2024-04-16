@@ -10,9 +10,26 @@
 
 運用には Google グループを使用しています。
 
-Google アカウントがなくても nvda-japanese-users+subscribe@googlegroups.com へのメール送信で登録できます。
-
 過去ログは公開されます。
+
+### 参加方法
+
+Google アカウントがなくても参加できます。
+
+登録したいメールアドレスから
+
+nvda-japanese-users+suscribe@googlegroups.com
+
+にメールを送り、返信される
+
+「NVDA Japanese Users への参加リクエスト」
+
+というメールにさらに返信メールを送ってください。
+
+返信が届かない場合は迷惑メールフォルダをご確認ください。
+
+
+### 発言方法
 
 発言するには以下のメールアドレスにメール送信してください。
 
