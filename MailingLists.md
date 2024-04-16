@@ -1,6 +1,6 @@
 # NVDA 日本語チーム メーリングリストのご案内
 
-## NVDA 日本語ユーザー (nvda-japanese-users) メーリングリスト
+## NVDA 日本語ユーザー (nvda-japanese-users)
 
 日本における NVDA ユーザーの情報交換のためのメーリングリストです。
 
