@@ -18,7 +18,7 @@ Google アカウントがなくても参加できます。
 
 登録したいメールアドレスから
 
-nvda-japanese-users+suscribe@googlegroups.com
+* `nvda-japanese-users+suscribe@googlegroups.com`
 
 にメールを送り、返信される
 
