@@ -8,13 +8,8 @@ NVDA 用音声エンジンの紹介
 
 - NVDA 2024.1 以降をサポートした Vocalizer for NVDA の後継品の発売が始まりました。
 - 詳細は [Tiflotecnia Voices for NVDA](http://www.tiflotecnia.com/) を参照してください。
-- 以下の内容は Vocalizer for NVDA についての説明です。
 
-追記 2020-02-17
-
-- Vocalizer for NVDA は現時点で NVDA 2019.3.1jp と互換性のあるバージョンが正式にリリースされていません。NVDA 2019.2.1jp のままお使いいただくことをおすすめします。
-
-更新 2019-07-08
+以下の内容は過去の製品 Vocalizer for NVDA についての説明です。
 
 [Vocalizer for NVDA](https://vocalizer-nvda.com/) の購入と設定方法は
 [「コミュニティ つどい」](http://pj.tudoi.jp/index.php?id=60#honmon)
