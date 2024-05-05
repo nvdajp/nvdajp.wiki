@@ -2,7 +2,13 @@ NVDA 用音声エンジンの紹介
 
 [本家版](https://github.com/nvaccess/nvda/wiki/ExtraVoices)
 
-## Vocalizer for NVDA
+## Tiflotecnia Voices for NVDA
+
+追記 2024-05-05
+
+- NVDA 2024.1 以降をサポートした Vocalizer for NVDA の後継品の発売が始まりました。
+- 詳細は [Tiflotecnia Voices for NVDA](http://www.tiflotecnia.com/) を参照してください。
+- 以下の内容は Vocalizer for NVDA についての説明です。
 
 追記 2020-02-17
 
