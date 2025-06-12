@@ -21,10 +21,6 @@ NVDA日本語チーム (NVDA Japanese Team) は日本におけるNVDAの開発�
 ## NVDA について
 
  * [開発者のためのNVDA教材リンク](https://github.com/nvdajp/nvdajp/wiki/ForDeveloper)
- * [NVDAの教材](https://osdn.net/projects/nvdajp/wiki/Tutorials)
- * [NVDAのアドオン](https://osdn.net/projects/nvdajp/wiki/Addons)
- * [NVDAが対応しているソフトウェアと点字ディスプレイ](https://osdn.net/projects/nvdajp/wiki/ApplicationSupport)
- * [NVDAに対応したアプリケーション開発](https://osdn.net/projects/nvdajp/wiki/ControllerClient)
  * [音声エンジン Vocalizer for NVDA など](https://github.com/nvdajp/nvdajp/wiki/ExtraVoices)
 
 ## 発表資料
