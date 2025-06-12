@@ -6,14 +6,17 @@ NVDA日本語チーム (NVDA Japanese Team) は日本におけるNVDAの開発�
  * [オンラインイベント](https://nvdajp.connpass.com/event/)
  * 私信でいただいたご意見は、個人を特定できないように修正して公開させていただくことがあります。
  * Twitter [#nvdajp](http://twitter.com/#!/search?q=%23nvdajp) で情報交換が行われています。
- * [Skype交流会](https://osdn.net/projects/nvdajp/wiki/SkypeMeeting)
  * Twitter [@nvdajp](http://twitter.com/#!/nvdajp) で GitHub の活動をお知らせします。
  * [nvda.jp](https://www.nvda.jp) はユーザー向けのサイトです。
  * [team.nvda.jp](https://team.nvda.jp) は活動報告ブログです。
  * [メーリングリスト](https://github.com/nvdajp/nvdajp/wiki/MailingLists)
  * [運営規約](https://github.com/nvdajp/nvdajp/wiki/JapaneseTeam)
  * [NVDA日本語版の貢献者](https://github.com/nvdajp/nvdajp/wiki/contributors_ja)
- * [旧システム (OSDN) Wiki フロントページ](https://osdn.net/projects/nvdajp/wiki/FrontPage)
+
+## NVDA に対応したアプリ開発 (OSDN の記録)
+
+ * [NVDA に対応したアプリケーションの開発](https://web.archive.org/web/20250209144729/https://osdn.net/projects/nvdajp/wiki/ControllerClient)
+ * [チケット #29342 コントローラークライアントAPIの拡張]https://web.archive.org/web/20240323041453/https://ja.osdn.net/projects/nvdajp/ticket/29342)
 
 ## NVDA について
 
