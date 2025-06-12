@@ -8,7 +8,6 @@ NVDA日本語チーム (NVDA Japanese Team) は日本におけるNVDAの開発�
  * Twitter [#nvdajp](http://twitter.com/#!/search?q=%23nvdajp) で情報交換が行われています。
  * Twitter [@nvdajp](http://twitter.com/#!/nvdajp) で GitHub の活動をお知らせします。
  * [nvda.jp](https://www.nvda.jp) はユーザー向けのサイトです。
- * [team.nvda.jp](https://team.nvda.jp) は活動報告ブログです。
  * [メーリングリスト](https://github.com/nvdajp/nvdajp/wiki/MailingLists)
  * [運営規約](https://github.com/nvdajp/nvdajp/wiki/JapaneseTeam)
  * [NVDA日本語版の貢献者](https://github.com/nvdajp/nvdajp/wiki/contributors_ja)
@@ -51,7 +50,6 @@ NVDA の翻訳に関して情報を得る方法は [本家の翻訳者ML](https:
 このMLに参加しただけでは翻訳用のサーバーにアクセスする権限もなく、作業をする義務もありません。
 
  * [2012年5月から西本が担当している本家の翻訳作業](http://ja.nishimotz.com/nvda_translations) 要改訂
- * 2013年10月以降 sourceforge.jp の subversion レポジトリは翻訳グループの練習およびファイル共有に使っています。
 
 ### アドオン開発
 
