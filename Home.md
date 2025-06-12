@@ -42,7 +42,7 @@ NVDA日本語チーム (NVDA Japanese Team) は日本におけるNVDAの開発�
 
 ### NVDA のリリース予定
 
- * [NVDA本家のリリースプロセスの説明(英語)](https://github.com/nvaccess/nvda/wiki/ReleaseProcess) は、あるバージョンのリリースに間に合わせるために開発者や翻訳者がいつごろ作業すればよいかが書かれています。
+ * [NVDA本家のリリースプロセスの説明(英語)](https://github.com/nvaccess/nvda/blob/master/projectDocs/community/releaseProcess.md) は、あるバージョンのリリースに間に合わせるために開発者や翻訳者がいつごろ作業すればよいかが書かれています。
  * [NVDA日本語チームのマイルストーン](https://github.com/nvdajp/nvdajp/milestones) は本家のリリース予定に基づいて設定されます。
 
 ### 翻訳
