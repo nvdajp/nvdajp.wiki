@@ -16,7 +16,7 @@ NVDA日本語チーム (NVDA Japanese Team) は日本におけるNVDAの開発�
 ## NVDA に対応したアプリ開発 (OSDN の記録)
 
  * [NVDA に対応したアプリケーションの開発](https://web.archive.org/web/20250209144729/https://osdn.net/projects/nvdajp/wiki/ControllerClient)
- * [チケット #29342 コントローラークライアントAPIの拡張]https://web.archive.org/web/20240323041453/https://ja.osdn.net/projects/nvdajp/ticket/29342)
+ * [チケット #29342 コントローラークライアントAPIの拡張](https://web.archive.org/web/20240323041453/https://ja.osdn.net/projects/nvdajp/ticket/29342)
 
 ## NVDA について
 
