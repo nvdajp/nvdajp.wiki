@@ -1,7 +1,7 @@
 # 任意団体 NVDA日本語チーム 運営規約
 
 * 制定：2012年7月9日
-* 改定：[2014年3月24日](https://osdn.net/projects/nvdajp/ticket/33387)
+* 改定：[2014年3月24日](https://web.archive.org/web/20190822050958/https://osdn.net/projects/nvdajp/ticket/33387)
 * 改定：[2020年1月1日](https://github.com/nvdajp/nvdajp/issues/230)
 * [役員名簿](https://github.com/nvdajp/nvdajp/wiki/BoardMembers)
 * [nvdajp-team メーリングリストについて](https://team.nvda.jp/?p=653)
